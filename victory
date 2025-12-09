@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Common HTML Errors</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #d9534f;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #5bc0de;
+            margin-top: 20px;
+        }
+        code {
+            background-color: #e9e9e9;
+            padding: 2px 4px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+        .error-example {
+            background-color: #f2dede;
+            border: 1px solid #ebccd1;
+            color: #a94442;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 4px;
+        }
+        .correct-example {
+            background-color: #dff0d8;
+            border: 1px solid #d0e9c6;
+            color: #3c763d;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 4px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Common Errors Found in HTML</h1>
+        <p>A list of common mistakes in HTML coding that can cause rendering, accessibility, and SEO issues. Tools like the [W3C Markup Validation Service](validator.w3.org) can help you find these errors.</p>
+
+        <ul>
+            <li>
+                <h2>1. Missing or Incorrect DOCTYPE</h2>
+                <p>The <code>&lt;!DOCTYPE html&gt;</code> declaration should be the very first line of your HTML code to ensure proper rendering.</p>
+                <div class="error-example">
+                    <strong>Incorrect:</strong>
+                    <pre><code>&lt;html lang="en"&gt;...</code></pre>
+                </div>
+                <div class="correct-example">
+                    <strong>Correct:</strong>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;...</code></pre>
+                </div>
+            </li>
+            <li>
+                <h2>2. Unclosed Tags</h2>
+                <p>Forgetting to close tags is a very common error, which can break the layout of the entire page.</p>
+                <div class="error-example">
+                    <strong>Incorrect:</strong>
+                    <pre><code>&lt;p&gt;This is a paragraph.
+&lt;div&gt;This is a div.&lt;/div&gt;</code></pre>
+                </div>
+                <div class="correct-example">
+                    <strong>Correct:</strong>
+                    <pre><code>&lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;div&gt;This is a div.&lt;/div&gt;</code></pre>
+                </div>
+            </li>
+            <li>
+                <h2>3. Improper Nesting</h2>
+                <p>Elements must be closed in the correct order (last in, first out) to maintain a proper structure.</p>
+                <div class="error-example">
+                    <strong>Incorrect:</strong>
+                    <pre><code>&lt;p&gt;This is a &lt;strong&gt;bold and
+paragraph.&lt;/p&gt;&lt;/strong&gt;</code></pre>
+                </div>
+                <div class="correct-example">
+                    <strong>Correct:</strong>
+                    <pre><code>&lt;p&gt;This is a &lt;strong&gt;bold and
+paragraph.&lt;/strong&gt;&lt;/p&gt;</code></pre>
+                </div>
+            </li>
+             <li>
+                <h2>4. Missing `alt` Attributes on Images</h2>
+                <p>The <code>alt</code> attribute is required for accessibility and provides alternative text if the image cannot be displayed.</p>
+                <div class="error-example">
+                    <strong>Incorrect:</strong>
+                    <pre><code>&lt;img src="dog.jpg"&gt;</code></pre>
+                </div>
+                <div class="correct-example">
+                    <strong>Correct:</strong>
+                    <pre><code>&lt;img src="dog.jpg" alt="A golden retriever dog"&gt;</code></pre>
+                </div>
+            </li>
+            <li>
+                <h2>5. Missing Quotation Marks for Attributes</h2>
+                <p>Attribute values should always be enclosed in double quotation marks.</p>
+                <div class="error-example">
+                    <strong>Incorrect:</strong>
+                    <pre><code>&lt;p title=I'm a tooltip&gt;Hover over me.&lt;/p&gt;</code></pre>
+                </div>
+                <div class="correct-example">
+                    <strong>Correct:</strong>
+                    <pre><code>&lt;p title="I'm a tooltip"&gt;Hover over me.&lt;/p&gt;</code></pre>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
